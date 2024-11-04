@@ -1,0 +1,12 @@
+{
+  "nav": { "home": "Home", "dashboard": "Dashboard", "settings": "Settings" },
+  "auth": { "signIn": "Sign In", "signOut": "Sign Out", "welcome": "Welcome, {name}!" },
+  "dashboard": {
+    "title": "Dashboard",
+    "stats": {
+      "users": "{count, plural, =0 {No users} =1 {1 user} other {# users}}",
+      "revenue": "Revenue: {amount, number, ::currency/USD}"
+    }
+  },
+  "errors": { "notFound": "Page not found", "serverError": "Something went wrong" }
+}

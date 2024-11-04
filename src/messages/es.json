@@ -1,0 +1,12 @@
+{
+  "nav": { "home": "Inicio", "dashboard": "Panel", "settings": "Configuración" },
+  "auth": { "signIn": "Iniciar sesión", "signOut": "Cerrar sesión", "welcome": "¡Bienvenido, {name}!" },
+  "dashboard": {
+    "title": "Panel de Control",
+    "stats": {
+      "users": "{count, plural, =0 {Sin usuarios} =1 {1 usuario} other {# usuarios}}",
+      "revenue": "Ingresos: {amount, number, ::currency/USD}"
+    }
+  },
+  "errors": { "notFound": "Página no encontrada", "serverError": "Algo salió mal" }
+}
