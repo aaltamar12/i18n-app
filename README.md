@@ -1,25 +1,18 @@
-# Multi-language App — Next.js + next-intl
+# i18n App
 
-Internationalized Next.js app with locale routing, type-safe translations, RTL support, and SEO.
+Next.js app with next-intl, locale routing, RTL support, and ICU message format.
 
-## Supported Locales
-- `en` — English (default)
-- `es` — Spanish
-- `ar` — Arabic (RTL)
-- `fr` — French
+## Getting started
 
-## URL Structure
-- `/en/dashboard`
-- `/es/dashboard`
-- `/ar/dashboard` (RTL layout)
-
-## Features
-- Locale detection from browser/cookie
-- Type-safe translations with ICU message format
-- Pluralization, date/number formatting
-- SEO: hreflang + canonical
-
-## Setup
 ```bash
-npm install && npm run dev
+npm install
+npm run dev
+```
+
+Supported locales: `en`, `es`, `ar`, `fr`.
+
+## Environment variables
+
+```
+NEXT_PUBLIC_DEFAULT_LOCALE=en
 ```
